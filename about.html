@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Tinsae Endalew</title>
+  <meta name="description" content="Background, education, technical skills, certificates, and embedded map for Tinsae Endalew.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">TE.</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Home</a></li>
+          <li><a class="site-nav__link is-active" href="about.html" aria-current="page">About</a></li>
+          <li><a class="site-nav__link" href="projects.html">Projects</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container about-grid">
+        <figure class="profile-figure">
+          <img
+            src="images/profile-avatar.svg"
+            alt="Monogram avatar with initials TE for Tinsae Endalew"
+            class="profile-figure__img"
+          >
+          <figcaption class="profile-figure__caption">
+            Tinsae Endalew &mdash; CS Student, St. Mary&rsquo;s University
+          </figcaption>
+        </figure>
+
+        <div class="about-story">
+          <h1>About Me</h1>
+          <p>
+            I am a third-year Computer Science student at St. Mary&rsquo;s University in Addis Ababa.
+            My strongest interests sit at the intersection of programming, web building, and
+            embedded systems&mdash;areas where clean code meets physical constraints.
+          </p>
+          <p>
+            Alongside my classes, I have completed 4 projects spanning web storefronts, backend
+            APIs, desktop management tools, and embedded prototypes, and earned 5 certificates
+            across software and emerging technologies.
+          </p>
+
+          <h2>Core Skills</h2>
+          <ul class="skill-tags">
+            <li>HTML5 &amp; CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Node.js &amp; Express</li>
+            <li>MySQL</li>
+            <li>Java (OOP)</li>
+            <li>Embedded Systems &amp; Sensors</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="matrix-heading">
+      <div class="container">
+        <h2 id="matrix-heading" class="section__title">Education &amp; Competency Matrix</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Academic Track, Core Competencies, and Milestone Summary</caption>
+            <thead>
+              <tr>
+                <th scope="col">Domain</th>
+                <th scope="col">Institution / Context</th>
+                <th scope="col">Primary Stack</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">B.Sc. Computer Science</th>
+                <td>St. Mary&rsquo;s University</td>
+                <td>Algorithms, OOP, Databases, Web</td>
+                <td>3rd Year (In Progress)</td>
+              </tr>
+              <tr>
+                <th scope="row">Web Building</th>
+                <td>Coursework &amp; Independent Builds</td>
+                <td>HTML, CSS, JS, Node.js, MySQL</td>
+                <td>Active</td>
+              </tr>
+              <tr>
+                <th scope="row">Embedded Systems</th>
+                <td>Lab &amp; Hardware Prototyping</td>
+                <td>C/C++, Microcontrollers, I/O</td>
+                <td>Active</td>
+              </tr>
+              <tr>
+                <th scope="row">Certifications</th>
+                <td>Technical Workshops &amp; Courses</td>
+                <td>Web, Programming, Robotics/AI</td>
+                <td>5 Certificates Earned</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="certs-heading">
+      <div class="container">
+        <h2 id="certs-heading" class="section__title">Certificates (5)</h2>
+        <ol class="cert-list">
+          <li><strong>Certificate 1:</strong> Web Fundamentals &amp; Responsive Design <em>(update title &amp; issuer)</em></li>
+          <li><strong>Certificate 2:</strong> Object-Oriented Programming in Java <em>(update title &amp; issuer)</em></li>
+          <li><strong>Certificate 3:</strong> Relational Databases &amp; SQL <em>(update title &amp; issuer)</em></li>
+          <li><strong>Certificate 4:</strong> Embedded Systems &amp; Microcontroller Basics <em>(update title &amp; issuer)</em></li>
+          <li><strong>Certificate 5:</strong> Emerging Technologies / Robotics Workshop <em>(update title &amp; issuer)</em></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="map-heading">
+      <div class="container">
+        <h2 id="map-heading" class="section__title">Location Context</h2>
+        <p class="section__intro">
+          Based in Addis Ababa, Ethiopia (general city area only&mdash;no residential address published).
+        </p>
+        <div class="map-embed">
+          <iframe
+            title="Map of Addis Ababa, Ethiopia"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=38.68%2C8.95%2C38.86%2C9.09&amp;layer=mapnik"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; <span id="year">2027</span> Tinsae Endalew. Built for Internet Programming I.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
