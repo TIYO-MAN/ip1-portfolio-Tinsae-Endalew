@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tinsae Endalew | Portfolio</title>
+  <meta name="description" content="Portfolio of Tinsae Endalew, 3rd-year Computer Science student at St. Mary's University specializing in web development and embedded systems.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">TE.</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link is-active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="projects.html">Projects</a></li>
+          <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Addis Ababa, Ethiopia &bull; St. Mary&rsquo;s University</p>
+          <h1 class="hero__title">Tinsae Endalew</h1>
+          <p class="hero__lead">
+            Third-year Computer Science student building practical web applications,
+            backend APIs, and embedded systems.
+          </p>
+          <p class="hero__summary">
+            I bridge software and hardware workflows—from semantic frontends and relational
+            databases to microcontroller prototypes. Across my coursework and independent builds,
+            I have completed <strong>4 projects</strong> and earned <strong>5 certificates</strong>.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="projects.html">View 4 Projects</a>
+            <a class="btn btn--secondary" href="about.html">About &amp; Certificates</a>
+            <a class="btn btn--ghost" href="contact.html">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="stat-card" aria-label="Portfolio highlights">
+          <h2 class="stat-card__heading">At a Glance</h2>
+          <ul class="stat-list">
+            <li class="stat-list__item">
+              <span class="stat-list__value">3rd Year</span>
+              <span class="stat-list__label">B.Sc. Computer Science</span>
+            </li>
+            <li class="stat-list__item">
+              <span class="stat-list__value">4</span>
+              <span class="stat-list__label">Featured Projects</span>
+            </li>
+            <li class="stat-list__item">
+              <span class="stat-list__value">5</span>
+              <span class="stat-list__label">Verified Certificates</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="pillars-heading">
+      <div class="container">
+        <h2 id="pillars-heading" class="section__title">Core Focus Areas</h2>
+        <div class="pillars-grid">
+          <article class="card">
+            <h3 class="card__title">Web &amp; Application Engineering</h3>
+            <p class="card__text">
+              Multi-page interfaces, RESTful Node.js services, and MySQL-backed workflows
+              focused on clarity, accessibility, and maintainability.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Embedded Systems</h3>
+            <p class="card__text">
+              Sensor integration, deterministic control logic, and hardware-software
+              debugging for compact real-world deployments.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title">Structured Problem Solving</h3>
+            <p class="card__text">
+              Object-oriented design, requirements modeling, and database schemas grounded
+              in university coursework.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; <span id="year">2027</span> Tinsae Endalew. Built for Internet Programming I.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
